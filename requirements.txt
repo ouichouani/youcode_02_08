@@ -1,6 +1,5 @@
 joblib
 numpy
-pandas
 scikit-learn
 tokenizers
 pandas
