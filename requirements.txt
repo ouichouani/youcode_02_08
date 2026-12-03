@@ -4,3 +4,4 @@ seaborn
 nltk
 datasets
 scikit-learn
+tensorflow
