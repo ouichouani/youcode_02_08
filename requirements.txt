@@ -1,6 +1,12 @@
+joblib
+numpy
+pandas
+scikit-learn
+tokenizers
 pandas
 matplotlib
 seaborn
 nltk
 datasets
-scikit-learn
+tensorflow
+gensim
