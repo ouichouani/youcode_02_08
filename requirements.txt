@@ -1,11 +1,6 @@
-joblib
-numpy
-scikit-learn
+streamlit
+tensorflow-cpu
 tokenizers
-pandas
-matplotlib
-seaborn
 nltk
-datasets
-tensorflow
-gensim
+numpy
+pandas
